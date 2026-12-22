@@ -3,7 +3,7 @@ from sqlalchemy.orm import sessionmaker
 from sqlalchemy.ext.declarative import declarative_base
 
 # sqlite3
-SQLALCHEMY_DATABASE_URL = "sqlite:///./todosapp.db"
+# SQLALCHEMY_DATABASE_URL = "sqlite:///./todosapp.db"
 
 # MySQL
 # SQLALCHEMY_DATABASE_URL = (
@@ -11,17 +11,15 @@ SQLALCHEMY_DATABASE_URL = "sqlite:///./todosapp.db"
 # )
 
 # postgres
-# SQLALCHEMY_DATABASE_URL = (
-#     "postgresql+psycopg2://postgres:password@localhost/TodoApplicationDatabase"
-# )
+SQLALCHEMY_DATABASE_URL = "postgresql://postgres.fcgzihultxxwowolwbik:hossain1997o@aws-1-ap-southeast-2.pooler.supabase.com:5432/postgres"
 
 # sqlite3
-engine = create_engine(
-    SQLALCHEMY_DATABASE_URL, connect_args={"check_same_thread": False}
-)
+# engine = create_engine(
+#     SQLALCHEMY_DATABASE_URL, connect_args={"check_same_thread": False}
+# )
 
 # # postgres
-# engine = create_engine(SQLALCHEMY_DATABASE_URL)
+engine = create_engine(SQLALCHEMY_DATABASE_URL)
 
 SessionLocal = sessionmaker(autoflush=False, autocommit=False, bind=engine)
 
