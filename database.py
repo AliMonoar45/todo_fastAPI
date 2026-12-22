@@ -11,8 +11,7 @@ from sqlalchemy.ext.declarative import declarative_base
 # )
 
 # postgres
-SQLALCHEMY_DATABASE_URL = "postgresql://postgres.fcgzihultxxwowolwbik:hossain1997o@aws-1-ap-southeast-2.pooler.supabase.com:5432/postgres"
-
+SQLALCHEMY_DATABASE_URL = "postgresql+psycopg2://postgres.fcgzihultxxwowolwbik:hossain1997o@aws-1-ap-southeast-2.pooler.supabase.com:5432/postgres"
 # sqlite3
 # engine = create_engine(
 #     SQLALCHEMY_DATABASE_URL, connect_args={"check_same_thread": False}
